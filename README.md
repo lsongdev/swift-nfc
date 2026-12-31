@@ -129,6 +129,8 @@ let data    = try await desfire.readData(fileID: files[0])
 
 **NDEF**
 
+For standard NDEF tags, the CoreNFC-backed transports also conform to `NDEFTagTransporting`. It exposes `queryNDEFStatus`, `readNativeNDEF`, and `writeNativeNDEF` without requiring the application to identify the memory layout. Native writes validate every record, check the actual encoded size and writable status, and never format a tag or retry a failed write using raw commands. The existing family-specific operations remain separate for appropriate use cases.
+
 ```swift
 let message = try await CoreExtendedNFC.readNDEF(info: info, transport: transport)
 try await CoreExtendedNFC.writeNDEF(message, info: info, transport: transport)

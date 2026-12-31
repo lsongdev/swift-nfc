@@ -224,8 +224,9 @@ open class NFCSessionManager: NSObject, NFCTagReaderSessionDelegate, @unchecked 
 
     public func tagReaderSession(_ session: NFCTagReaderSession, didDetect tags: [NFCTag]) {
         guard scanState.isCurrent(session) else { return }
-        guard let detectedTag = tags.first else {
-            NFCLog.debug("No tags in detection batch, restarting polling", source: "Session")
+        guard tags.count == 1, let detectedTag = tags.first else {
+            NFCLog.debug("Expected exactly one tag, restarting polling", source: "Session")
+            session.alertMessage = String(localized: "Present only one NFC tag", bundle: .module)
             session.restartPolling()
             return
         }
