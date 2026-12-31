@@ -24,6 +24,7 @@
 // - [ICAO]       ICAO Doc 9303 Part 11 (8th ed.), Appendix D.1
 //                https://www.icao.int/publications/Documents/9303_p11_cons_en.pdf
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

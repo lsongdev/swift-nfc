@@ -5,6 +5,7 @@
 // - ICAO Doc 9303 Part 10 §4.7 (DG1 MRZ, DG11/DG12 additional details)
 // - ICAO Doc 9303 Part 11 §5.1 (passive authentication)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

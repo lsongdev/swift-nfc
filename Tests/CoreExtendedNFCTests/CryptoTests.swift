@@ -11,6 +11,7 @@
 // - JMRTD (Java eMRTD) reference implementation:
 //   https://github.com/jmrtd/jmrtd/blob/master/jmrtd/src/main/java/org/jmrtd/Util.java
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

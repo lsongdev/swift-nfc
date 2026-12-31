@@ -1,3 +1,4 @@
+import CoreExtendedNFCIdentity
 import UIKit
 
 // MARK: - Search

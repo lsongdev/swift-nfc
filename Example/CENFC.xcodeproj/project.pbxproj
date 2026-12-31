@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		ABCDEF000000000000000002 /* CoreExtendedNFCIdentity in Frameworks */ = {isa = PBXBuildFile; productRef = ABCDEF000000000000000001 /* CoreExtendedNFCIdentity */; };
 		2A812599E25F736ED69BEC33 /* LookInsideServer in Frameworks */ = {isa = PBXBuildFile; productRef = 2A7586257684D361DB10F4B6 /* LookInsideServer */; };
 		504CD4592F608D290015F2E4 /* ColorfulX in Frameworks */ = {isa = PBXBuildFile; productRef = 504CD4582F608D290015F2E4 /* ColorfulX */; };
 		504CD45F2F608D480015F2E4 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 504CD45E2F608D480015F2E4 /* SnapKit */; };
@@ -152,6 +153,7 @@
 				508966122F7005B200F40110 /* ConfigurableKit in Frameworks */,
 				504CD4652F608D650015F2E4 /* Then in Frameworks */,
 				504CD4672F608D8A0015F2E4 /* CoreExtendedNFC in Frameworks */,
+				ABCDEF000000000000000002 /* CoreExtendedNFCIdentity in Frameworks */,
 				5067F67B2F6169DB00633731 /* SPIndicator in Frameworks */,
 				504CD45F2F608D480015F2E4 /* SnapKit in Frameworks */,
 				504CD4622F608D540015F2E4 /* SwifterSwift in Frameworks */,
@@ -246,6 +248,7 @@
 				504CD4612F608D540015F2E4 /* SwifterSwift */,
 				504CD4642F608D650015F2E4 /* Then */,
 				504CD4662F608D8A0015F2E4 /* CoreExtendedNFC */,
+				ABCDEF000000000000000001 /* CoreExtendedNFCIdentity */,
 				5067F67A2F6169DB00633731 /* SPIndicator */,
 				508966112F7005B200F40110 /* ConfigurableKit */,
 				2A7586257684D361DB10F4B6 /* LookInsideServer */,
@@ -954,6 +957,7 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		ABCDEF000000000000000001 /* CoreExtendedNFCIdentity */ = {isa = XCSwiftPackageProductDependency; package = 504CD4682F608D8A0015F2E4 /* XCLocalSwiftPackageReference ".." */; productName = CoreExtendedNFCIdentity; };
 		2A7586257684D361DB10F4B6 /* LookInsideServer */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 74E5A552E8D49D4D2EBB38F5 /* XCRemoteSwiftPackageReference "LookInside-Release" */;

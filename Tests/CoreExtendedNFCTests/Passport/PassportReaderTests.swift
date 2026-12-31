@@ -7,6 +7,7 @@
 //   https://www.icao.int/publications/Documents/9303_p11_cons_en.pdf
 // - ICAO Doc 9303 Part 11, Appendix D.1: MRZ key derivation test vector
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

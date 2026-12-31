@@ -12,6 +12,7 @@
 // AES secure messaging vectors were computed independently with the OpenSSL CLI
 // (`openssl enc`, `openssl mac CMAC`) from the Appendix G.1 session keys.
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 #if canImport(OpenSSL)
     import OpenSSL

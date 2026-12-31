@@ -11,6 +11,7 @@
 // - JMRTD AESSecureMessagingWrapper.java:
 //   https://github.com/jmrtd/jmrtd/blob/master/jmrtd/src/main/java/org/jmrtd/AESSecureMessagingWrapper.java
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

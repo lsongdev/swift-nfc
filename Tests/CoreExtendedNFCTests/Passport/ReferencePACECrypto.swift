@@ -1,4 +1,5 @@
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import CryptoKit
 import Foundation
 

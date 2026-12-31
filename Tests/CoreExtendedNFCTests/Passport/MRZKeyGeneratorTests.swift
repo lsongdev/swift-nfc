@@ -9,6 +9,7 @@
 //   https://github.com/jmrtd/jmrtd/blob/master/jmrtd/src/main/java/org/jmrtd/lds/icao/MRZInfo.java
 // - Character values: 0-9→0-9, A-Z→10-35, <→0 (ICAO 9303 Part 3, Table 9)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

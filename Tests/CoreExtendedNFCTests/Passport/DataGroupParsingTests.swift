@@ -17,6 +17,7 @@
 // - ISO/IEC 7816-4: SELECT (A4), READ BINARY (B0), GET CHALLENGE (84),
 //   MUTUAL AUTHENTICATE (82), INTERNAL AUTHENTICATE (88)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

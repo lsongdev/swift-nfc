@@ -1,3 +1,4 @@
+import CoreExtendedNFCIdentity
 import ConfigurableKit
 import CoreExtendedNFC
 import SnapKit

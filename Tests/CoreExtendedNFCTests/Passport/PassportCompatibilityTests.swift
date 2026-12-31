@@ -5,6 +5,7 @@
 // - ICAO Doc 9303 Part 11, §6.1 (Active Authentication)
 // - ISO/IEC 15444-1, Annex I (JP2 boxes)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import CryptoKit
 import Foundation
 import Testing

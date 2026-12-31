@@ -14,6 +14,7 @@
 //   - EC: OID 1.2.840.10045.2.1 (id-ecPublicKey)
 //   - BrainpoolP256r1: OID 1.3.36.3.3.2.8.1.1.7
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import CryptoKit
 import Foundation
 #if canImport(OpenSSL)

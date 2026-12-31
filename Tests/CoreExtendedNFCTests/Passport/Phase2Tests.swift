@@ -12,6 +12,7 @@
 // - JMRTD PassportService.java:
 //   https://github.com/jmrtd/jmrtd/blob/master/jmrtd/src/main/java/org/jmrtd/PassportService.java
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

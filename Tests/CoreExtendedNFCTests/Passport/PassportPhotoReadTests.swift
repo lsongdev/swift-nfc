@@ -7,6 +7,7 @@
 // - ISO/IEC 39794-5 (face image data), encoded as in JMRTD `FaceImageDataBlock`
 // - AndyQ/NFCPassportReader issues 183 and 206: reads that break off in DG2
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import CryptoKit
 import Foundation
 import Testing

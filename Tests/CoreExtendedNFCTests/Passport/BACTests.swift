@@ -10,6 +10,7 @@
 // - Android AOSP NFCPassportReader (reference for BAC flow):
 //   https://github.com/nicholasng1998/NFCPassportReader (community implementation)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

@@ -23,12 +23,15 @@ jobs:
       - name: Show Xcode Version
         run: xcodebuild -version
 
+      - name: Check the dependency-free base target
+        run: swift package dump-package | python3 -c 'import json,sys; package=json.load(sys.stdin); base=next(t for t in package["targets"] if t["name"]=="CoreExtendedNFC"); assert not base["dependencies"], "Base NFC target must not depend on optional providers"'
+
       - name: Select iOS Simulator
         id: simulator
         run: echo "destination=$(./Scripts/select-ios-simulator.sh)" >> "$GITHUB_OUTPUT"
 
       - name: Run Swift Package Tests
-        run: xcodebuild -scheme CoreExtendedNFC -destination '${{ steps.simulator.outputs.destination }}' test
+        run: xcodebuild -scheme CoreExtendedNFC-Package -destination '${{ steps.simulator.outputs.destination }}' test
 
   example-app-tests:
     runs-on: macos-26

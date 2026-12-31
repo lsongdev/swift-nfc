@@ -1,6 +1,7 @@
 import AVFoundation
 import ConfigurableKit
 import CoreExtendedNFC
+import CoreExtendedNFCIdentity
 import SnapKit
 import Then
 import UIKit

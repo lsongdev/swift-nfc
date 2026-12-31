@@ -9,6 +9,7 @@
 // - JMRTD DESedeSecureMessagingWrapper.java:
 //   https://github.com/jmrtd/jmrtd/blob/master/jmrtd/src/main/java/org/jmrtd/DESedeSecureMessagingWrapper.java
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

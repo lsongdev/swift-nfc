@@ -1,5 +1,6 @@
 import ConfigurableKit
 import CoreExtendedNFC
+import CoreExtendedNFCIdentity
 import ImageIO
 import QuickLook
 import SnapKit

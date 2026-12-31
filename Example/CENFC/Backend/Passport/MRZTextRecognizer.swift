@@ -1,3 +1,4 @@
+import CoreExtendedNFCIdentity
 import Vision
 
 /// Image in, lines of text out. Works on the device and keeps nothing.

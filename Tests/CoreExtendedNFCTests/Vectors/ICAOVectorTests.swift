@@ -30,6 +30,7 @@
 // - Part 11 H.1: Kπ `591468CD…` is not KDF(K, 3) of the Appendix G MRZ key the text
 //   says it reuses, and Integrated Mapping is unsupported, so H is not exercised here.
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

@@ -3,6 +3,7 @@
 // After refactoring, ScanRecord wraps CardInfo directly and DumpRecord wraps MemoryDump
 // directly. These tests verify that PropertyList encode → decode preserves all fields.
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

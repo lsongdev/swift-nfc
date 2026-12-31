@@ -10,6 +10,7 @@
 // - ICAO Doc 9303 Part 10 §4.7.2: DG2 biometric template nesting
 // - ITU-T X.690 §8.3: INTEGER encoding
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

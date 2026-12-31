@@ -1,5 +1,6 @@
 @testable import CENFC
 import CoreExtendedNFC
+import CoreExtendedNFCIdentity
 import Foundation
 import ImageIO
 import Testing

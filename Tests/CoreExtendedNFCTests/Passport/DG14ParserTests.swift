@@ -12,6 +12,7 @@
 // - Bouncy Castle EACObjectIdentifiers javadoc:
 //   https://downloads.bouncycastle.org/java/docs/bcutil-jdk15to18-javadoc/org/bouncycastle/asn1/eac/EACObjectIdentifiers.html
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

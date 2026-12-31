@@ -7,6 +7,7 @@ import Testing
 // - ICAO 9303-5 §4.2.2 Note j and §4.2.4 (TD1 long document number)
 // - ICAO 9303-6 §4.2.2 Note j and §4.2.4 (TD2 long document number)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 
 struct MRZDataTests {
     // Document number D23145890734: principal D23145890, overflow 734, check digit 9.

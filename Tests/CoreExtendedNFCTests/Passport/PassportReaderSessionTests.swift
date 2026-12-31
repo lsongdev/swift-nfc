@@ -5,6 +5,7 @@
 // - ICAO Doc 9303 Part 11, Appendix D (MRZ key and chip randoms used by the simulator)
 // - ISO/IEC 7816-4 §11.3.3: READ BINARY odd INS B1 with offset DO'54, response DO'53
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

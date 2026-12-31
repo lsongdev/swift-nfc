@@ -1,3 +1,4 @@
+import CoreExtendedNFCIdentity
 import AVFoundation
 import SnapKit
 import Then

@@ -5,6 +5,7 @@
 // - RFC 5652 §5.3 (SignerIdentifier) and §11.1 (content-type attribute)
 // - ITU-T X.690 §8.1.3.6 (indefinite length)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import OpenSSL
 import Security

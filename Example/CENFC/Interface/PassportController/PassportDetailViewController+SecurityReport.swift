@@ -1,4 +1,5 @@
 import CoreExtendedNFC
+import CoreExtendedNFCIdentity
 import UIKit
 
 extension PassportDetailViewController {

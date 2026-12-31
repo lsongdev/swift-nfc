@@ -5,6 +5,7 @@
 // - ROCA fingerprint: Nemec et al., "The Return of Coppersmith's Attack", ACM CCS 2017
 // - RFC 5280 §4.1 (Certificate), RFC 8017 A.1.1 (RSAPublicKey)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import OpenSSL
 import Testing

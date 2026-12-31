@@ -6,6 +6,7 @@
 // - ICAO Doc 9303 Part 11 §4.4.3.3 (PACE: reject a chip public key equal to the terminal's)
 // - RFC 5652 §5.3 (SignerInfo SID identifies the signing certificate)
 @testable import CoreExtendedNFC
+@testable import CoreExtendedNFCIdentity
 import Foundation
 import Testing
 

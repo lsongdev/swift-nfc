@@ -2,11 +2,16 @@
 
 NFC protocol logic for iOS, built on top of CoreNFC.
 
-Identify cards, read/write memory, dump tags, read eMRTD passports — async/await. The only external dependency is [openssl-spm](https://github.com/Lakr233/openssl-spm), used for passport cryptography (PACE, Passive Authentication, Active Authentication).
+Identify cards, read/write memory, dump tags, read eMRTD passports — async/await. The base `CoreExtendedNFC` product has no OpenSSL target dependency. The optional `CoreExtendedNFCIdentity` product retains the existing electronic-document implementation and uses [openssl-spm](https://github.com/Lakr233/openssl-spm).
 
 [![App Store Icon](./Example/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg)](https://apps.apple.com/app/cenfc/id6760399948)
 
 ![CENFC App](./Example/Apptisan_CENFC.jpeg)
+
+## Package products
+
+- `CoreExtendedNFC`: standard NFC sessions, tag identification, NDEF, tag memory protocols and shared models. Does not link OpenSSL.
+- `CoreExtendedNFCIdentity`: optional electronic-document feature adapter. It depends on the base product, never the reverse, and retains the existing implementation and validation behavior. Import this module alongside `CoreExtendedNFC` if you use the electronic-document APIs or models. Selecting the base product alone does not link OpenSSL (SwiftPM may still resolve the optional dependency in the package manifest).
 
 ## Why This Exists
 
@@ -80,6 +85,8 @@ session.invalidate()                    // or session.invalidate(errorMessage: "
 // Scan and dump
 let (info, dump) = try await CoreExtendedNFC.scanAndDump()
 print(dump.exportHex())
+
+import CoreExtendedNFCIdentity
 
 // Read a passport (ICAO 9303 Part 11 Appendix D example key)
 do {
